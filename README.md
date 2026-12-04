@@ -31,7 +31,7 @@
 ![Redshift](https://img.shields.io/badge/Amazon%20Redshift-4053D6?style=for-the-badge&logo=amazon-aws)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana)
-
+![Proxmox](https://img.shields.io/badge/Proxmox-VE%209.x-E57000?logo=proxmox&logoColor=white)
 ---
 
 ## 🔍 What I'm Working On
