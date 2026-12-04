@@ -30,7 +30,7 @@
 ![Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow)
 ![Redshift](https://img.shields.io/badge/Amazon%20Redshift-4053D6?style=for-the-badge&logo=amazon-aws)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb)
-![Grafana](https://img.shields.io/badge/Grafana-F2F4F9&logo=grafana&logoColor=orange&labelColor=F2F4F9)
+![Grafana](https://img.shields.io/badge/Grafana-F2F4F9?logo=grafana&logoColor=orange&labelColor=F2F4F9)
 ![Proxmox](https://img.shields.io/badge/Proxmox-VE%209.x-E57000?logo=proxmox&logoColor=white)
 ---
 
